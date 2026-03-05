@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kelly-criterion-viz"
+version = "0.1.0"
+description = "Kelly Criterion visualization: Expected log growth vs leverage"
+authors = [{name = "Your Name", email = "your.email@example.com"}]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.20",
+    "matplotlib>=3.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[project.scripts]
+kelly-plot = "kelly_growth:main"
+
+[tool.setuptools]
+py-modules = ["kelly_growth"]
